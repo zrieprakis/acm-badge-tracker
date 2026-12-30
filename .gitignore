@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build/
+*.log
+.env
+.env.local
+data/
+*.db
+*.db-journal
+.DS_Store
+coverage/
+.claude/
+
+# Contains a private key - must never be committed.
+SelfSigned/
